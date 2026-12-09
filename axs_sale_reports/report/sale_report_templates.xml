@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- shared by the on-screen preview and the PDF -->
+    <template id="report_body">
+        <div class="o_axs_sale_report">
+            <style>
+                .o_axs_sale_report table.o_axs_table { width: 100%; border-collapse: collapse; margin-bottom: 18px; }
+                .o_axs_sale_report table.o_axs_table th { background: #18244a; color: #ffffff; padding: 5px 7px; font-weight: 600; }
+                .o_axs_sale_report table.o_axs_table td { padding: 4px 7px; border-bottom: 1px solid #e5e7eb; }
+                .o_axs_sale_report table.o_axs_table tr.o_axs_total td { font-weight: 700; border-top: 2px solid #18244a; border-bottom: none; }
+                .o_axs_sale_report .o_axs_num { text-align: right; white-space: nowrap; }
+                .o_axs_sale_report tr.refund td, .o_axs_sale_report tr.lost td, .o_axs_sale_report tr.loss td { color: #c0392b; }
+                .o_axs_sale_report tr.new td { color: #1e8449; }
+                .o_axs_sale_report tr.overdue td { color: #b9770e; }
+                .o_axs_sale_report h4.o_axs_section { margin: 14px 0 6px; color: #18244a; font-size: 16px; }
+                .o_axs_sale_report .o_axs_meta { color: #6c757d; margin-bottom: 10px; }
+                .o_axs_sale_report .o_axs_summary { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+                .o_axs_sale_report .o_axs_kpi { border: 1px solid #dee2e6; border-radius: 6px; padding: 6px 12px; min-width: 140px; }
+                .o_axs_sale_report .o_axs_kpi small { color: #6c757d; display: block; }
+                .o_axs_sale_report .o_axs_bar { height: 10px; background: #2f9e6f; border-radius: 3px; }
+            </style>
+            <h3 style="margin-bottom: 2px;"><t t-out="data['title']"/></h3>
+            <div class="o_axs_meta">
+                <t t-out="data['period']"/> &#183; <t t-out="data['filters']"/> &#183; Amounts in <t t-out="data['currency']"/>
+            </div>
+            <div class="alert alert-warning" role="alert" t-if="data.get('truncated')" t-out="data['truncated']"/>
+            <div class="o_axs_summary" t-if="data['summary']">
+                <div class="o_axs_kpi" t-foreach="data['summary']" t-as="kpi">
+                    <small t-out="kpi[0]"/>
+                    <strong t-out="kpi[1]"/>
+                </div>
+            </div>
+            <t t-foreach="data['sections']" t-as="section">
+                <h4 class="o_axs_section" t-if="section['title']" t-out="section['title']"/>
+                <div class="o_axs_meta" t-if="section['note']" t-out="section['note']"/>
+                <table class="o_axs_table" t-if="section['rows']">
+                    <thead>
+                        <tr>
+                            <th t-foreach="section['columns']" t-as="column"
+                                t-att-class="'o_axs_num' if column['k'] in ('money', 'qty', 'int', 'percent') else ''"
+                                t-out="column['label']"/>
+                            <th t-if="section.get('bars')" style="width: 22%;"/>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr t-foreach="section['rows']" t-as="line" t-att-class="line['css']">
+                            <td t-foreach="line['cells']" t-as="cell"
+                                t-att-class="'o_axs_num' if cell['k'] in ('money', 'qty', 'int', 'percent') else ''"
+                                t-out="cell['t']"/>
+                            <td t-if="section.get('bars')">
+                                <div class="o_axs_bar" t-attf-style="width: #{max(min(section['bars'][line_index]['share'] * (100.0 / max(max(b['share'] for b in section['bars']), 0.0001)), 100), 1)}%;"/>
+                            </td>
+                        </tr>
+                        <tr class="o_axs_total" t-if="section['total']">
+                            <td t-foreach="section['total']" t-as="cell"
+                                t-att-class="'o_axs_num' if cell['k'] in ('money', 'qty', 'int', 'percent') else ''"
+                                t-out="cell['t']"/>
+                            <td t-if="section.get('bars')"/>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="o_axs_meta" t-if="not section['rows']">No data for these options.</p>
+            </t>
+        </div>
+    </template>
+
+    <template id="report_sale_reports">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-set="o" t-value="doc"/>
+                <t t-set="company" t-value="doc.company_ids[:1]"/>
+                <t t-call="web.external_layout">
+                    <div class="page" style="font-size: 11px;">
+                        <t t-set="data" t-value="doc._axs_display_data()"/>
+                        <t t-call="axs_sale_reports.report_body"/>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

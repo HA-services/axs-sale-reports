@@ -1,0 +1,1133 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_sale_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 10:04+0000\n"
+"PO-Revision-Date: 2026-12-09 10:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_sale_reports
+#: model:ir.actions.report,print_report_name:axs_sale_reports.action_report_sale_reports
+msgid ""
+"'%s' % dict(object._fields['report_type'].selection).get(object.report_type)"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "(comparison)"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "(period)"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__payment_state__all
+msgid "All"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "All %s"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__order_state__all
+msgid "All except cancelled"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,help:axs_sale_reports.field_axs_sale_report_wizard__include_bills
+msgid "Also list vendor bills and refunds, shown separately."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Amount"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Amount Due"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "Amounts in %s"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Average Price"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Base"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__analysis_base
+msgid "Based On"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__mode__basic
+msgid "Basic"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__can_see_all
+msgid "Can See All"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Cancel"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "Categories"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Category"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__day_columns
+msgid "Columns"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__company_ids
+msgid "Companies"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "Companies: %s"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Company"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__compare_from
+msgid "Compare From"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__compare_to
+msgid "Compare To"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__compare_with
+msgid "Compare With"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__mode__compare
+msgid "Compare two periods"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Comparison period: %s"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__order_state__confirmed
+msgid "Confirmed orders"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Cost"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__compare_with__custom
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__custom
+msgid "Custom"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Customer"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_customer_analysis
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__customer_analysis
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_customer_analysis
+msgid "Customer Sales Analysis"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Customer invoices and credit notes"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__partner_ids
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__profit_group__customer
+#, python-format
+msgid "Customers"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__profit_group__both
+msgid "Customers and products"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid ""
+"Daily columns are limited to 31 days. Shorten the period or use the days of "
+"the week."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Date"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_day_wise
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__day_wise
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_day_wise
+msgid "Day-Wise Product Sales"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__day_columns__weekday
+msgid "Days of the week"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Delivered"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Difference"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Documents"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Due"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Due Date"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__day_columns__date
+msgid "Each date (up to 31 days)"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_preview
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Excel"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Filters"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__date_from
+msgid "From"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__profit_group
+msgid "Group By"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__group_by_customer
+msgid "Group by Customer"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__include_bills
+msgid "Include Vendor Bills"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_invoice_payment
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__invoice_payment
+#: model:ir.ui.menu,name:axs_sale_reports.menu_invoice_report_payment
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_invoice_payment
+msgid "Invoice Payments"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__invoice_state
+msgid "Invoice Status"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Invoiced"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Invoices"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__last_month
+msgid "Last month"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__last_quarter
+msgid "Last quarter"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__last_week
+msgid "Last week"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__last_year
+msgid "Last year"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__order_state__locked
+msgid "Locked"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Lost"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Margin"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__min_amount
+msgid "Minimum Amount"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__min_qty
+msgid "Minimum Quantity"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "New"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "No data"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.report_body
+msgid "No data for these options."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "No salesperson"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "No tax"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__payment_state__not_paid
+msgid "Not paid"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Number"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__top_count
+msgid "Number of Items"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,help:axs_sale_reports.field_axs_sale_report_wizard__min_amount
+msgid "Only show customers or products above this amount."
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,help:axs_sale_reports.field_axs_sale_report_wizard__min_qty
+msgid "Only show products sold above this quantity."
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Only your own documents are included."
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__invoice_state__open
+msgid "Open"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__invoice_state__both
+msgid "Open and paid"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_preview
+msgid "Options"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Order"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__order_state
+msgid "Order Status"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Ordered"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Orders"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Other"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_preview
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "PDF"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__invoice_state__paid
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__payment_state__paid
+#, python-format
+msgid "Paid"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__payment_state__partial
+msgid "Partially paid"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Partner"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Payment Method"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__payment_state
+#, python-format
+msgid "Payment Status"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Payments received on these orders"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Payments reconciled with the posted invoices of these orders."
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__period
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Period"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__preview_html
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Preview"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Previous Rank"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__compare_with__previous
+msgid "Previous period"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Product"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__categ_ids
+msgid "Product Categories"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_indent
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__indent
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_indent
+msgid "Product Sales Indent"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__product_ids
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__analysis_base__products
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__profit_group__product
+#, python-format
+msgid "Products"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Profit"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Quantity"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__order_state__draft
+msgid "Quotations"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__order_state__sent
+msgid "Quotations sent"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Rank"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_preview
+msgid "Refresh"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__report_type
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+msgid "Report"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__mode
+msgid "Report Mode"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Revenue"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__payment_state__reversed
+msgid "Reversed"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Sales"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Sales Amount"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_details
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__details
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_details
+msgid "Sales Details"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.ui.menu,name:axs_sale_reports.menu_invoice_reports_root
+msgid "Sales Invoice Reports"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_invoice_summary
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__invoice_summary
+#: model:ir.ui.menu,name:axs_sale_reports.menu_invoice_report_summary
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_invoice_summary
+msgid "Sales Invoice Summary"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_profit
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__profit
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_profit
+msgid "Sales Product Profit"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#: model:ir.actions.report,name:axs_sale_reports.action_report_sale_reports
+#: model:ir.model,name:axs_sale_reports.model_axs_sale_report_wizard
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_preview
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.view_sale_report_wizard
+#, python-format
+msgid "Sales Report"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.ui.menu,name:axs_sale_reports.menu_sale_reports_root
+msgid "Sales Reports"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__team_ids
+msgid "Sales Teams"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_category
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__category
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_category
+msgid "Sales by Category"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_salesperson
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__salesperson
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_salesperson
+msgid "Sales by Salesperson"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__analysis_base__orders
+msgid "Sales orders"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__order_state__sale
+msgid "Sales orders (not locked)"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "Sales teams"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Salesperson"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__user_ids
+#, python-format
+msgid "Salespersons"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__compare_with__last_year
+msgid "Same period last year"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Share"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid ""
+"Showing the first %(shown)s of %(total)s rows. Download the Excel file for "
+"all rows."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Status"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Tax Amount"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Taxes"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "The Python library xlsxwriter is required for Excel files."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "The number of items cannot be negative."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "The start of the comparison period must be before its end."
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "The start of the period must be before its end."
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__this_month
+msgid "This month"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__this_quarter
+msgid "This quarter"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__this_week
+msgid "This week"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__this_year
+msgid "This year"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields,field_description:axs_sale_reports.field_axs_sale_report_wizard__date_to
+msgid "To"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "To Deliver"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__today
+msgid "Today"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_top_customers
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__top_customers
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_top_customers
+msgid "Top Customers"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.actions.act_window,name:axs_sale_reports.action_report_top_products
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__report_type__top_products
+#: model:ir.ui.menu,name:axs_sale_reports.menu_report_top_products
+msgid "Top Selling Products"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#: code:addons/axs_sale_reports/models/sale_report_wizard.py:0
+#, python-format
+msgid "Total"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Total Qty"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Total due"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Total untaxed sales"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Totals by payment method"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Type"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Unit"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Untaxed"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Untaxed Amount"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Untaxed Sales"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "Vendor bills and refunds"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model:ir.model.fields.selection,name:axs_sale_reports.selection__axs_sale_report_wizard__period__yesterday
+msgid "Yesterday"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "customers"
+msgstr ""
+
+#. module: axs_sale_reports
+#. odoo-python
+#: code:addons/axs_sale_reports/models/sale_report_builders.py:0
+#, python-format
+msgid "products"
+msgstr ""
+
+#. module: axs_sale_reports
+#: model_terms:ir.ui.view,arch_db:axs_sale_reports.report_body
+msgid "· Amounts in"
+msgstr ""
