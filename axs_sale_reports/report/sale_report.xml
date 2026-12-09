@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_sale_reports" model="report.paperformat">
+        <field name="name">Sales Reports (A4 landscape)</field>
+        <field name="format">A4</field>
+        <field name="orientation">Landscape</field>
+        <field name="margin_top">25</field>
+        <field name="margin_bottom">18</field>
+        <field name="margin_left">7</field>
+        <field name="margin_right">7</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">20</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_sale_reports" model="ir.actions.report">
+        <field name="name">Sales Report</field>
+        <field name="model">axs.sale.report.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">axs_sale_reports.report_sale_reports</field>
+        <field name="report_file">axs_sale_reports.report_sale_reports</field>
+        <field name="print_report_name">'%s' % dict(object._fields['report_type'].selection).get(object.report_type)</field>
+        <field name="paperformat_id" ref="paperformat_sale_reports"/>
+    </record>
+</odoo>
