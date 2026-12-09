@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_sale_report_wizard" model="ir.ui.view">
+        <field name="name">axs.sale.report.wizard.form</field>
+        <field name="model">axs.sale.report.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Sales Report">
+                <field name="can_see_all" invisible="1"/>
+                <field name="currency_id" invisible="1"/>
+                <group>
+                    <group string="Report">
+                        <field name="report_type"/>
+                        <field name="mode" widget="radio" options="{'horizontal': true}"
+                               invisible="report_type not in ('top_customers', 'top_products')"/>
+                        <field name="analysis_base" widget="radio" options="{'horizontal': true}"
+                               invisible="report_type != 'customer_analysis'"/>
+                        <field name="profit_group" invisible="report_type != 'profit'"/>
+                        <field name="day_columns" invisible="report_type != 'day_wise'"/>
+                        <field name="top_count" invisible="report_type not in ('top_customers', 'top_products')"/>
+                        <field name="min_amount" invisible="report_type not in ('top_customers', 'top_products')"/>
+                        <field name="min_qty" invisible="report_type != 'top_products'"/>
+                        <field name="order_state" invisible="report_type in ('invoice_payment', 'invoice_summary')"/>
+                        <field name="invoice_state" invisible="report_type != 'invoice_summary'"/>
+                        <field name="group_by_customer" invisible="report_type != 'invoice_summary'"/>
+                        <field name="payment_state" invisible="report_type != 'invoice_payment'"/>
+                        <field name="include_bills" invisible="report_type != 'invoice_payment'"/>
+                    </group>
+                    <group string="Period">
+                        <field name="period"/>
+                        <field name="date_from"/>
+                        <field name="date_to"/>
+                        <field name="compare_with" invisible="mode != 'compare' or report_type not in ('top_customers', 'top_products')"/>
+                        <field name="compare_from" invisible="mode != 'compare' or report_type not in ('top_customers', 'top_products')"
+                               readonly="compare_with != 'custom'" force_save="1"/>
+                        <field name="compare_to" invisible="mode != 'compare' or report_type not in ('top_customers', 'top_products')"
+                               readonly="compare_with != 'custom'" force_save="1"/>
+                    </group>
+                </group>
+                <group string="Filters">
+                    <group>
+                        <field name="company_ids" widget="many2many_tags" options="{'no_create': True}"
+                               domain="[('id', 'in', allowed_company_ids)]" groups="base.group_multi_company"/>
+                        <field name="team_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                        <field name="user_ids" widget="many2many_tags_avatar" options="{'no_create': True}"
+                               invisible="not can_see_all"/>
+                        <field name="partner_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    </group>
+                    <group invisible="report_type in ('invoice_payment', 'invoice_summary', 'salesperson', 'top_customers')">
+                        <field name="categ_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                        <field name="product_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    </group>
+                </group>
+                <p class="text-muted" invisible="can_see_all">
+                    Only your own documents are included.
+                </p>
+                <footer>
+                    <button name="action_preview" type="object" string="Preview" class="btn-primary" icon="fa-eye"/>
+                    <button name="action_pdf" type="object" string="PDF" icon="fa-file-pdf-o"/>
+                    <button name="action_xlsx" type="object" string="Excel" icon="fa-file-excel-o"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_sale_report_preview" model="ir.ui.view">
+        <field name="name">axs.sale.report.wizard.preview</field>
+        <field name="model">axs.sale.report.wizard</field>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <form string="Sales Report" create="0" edit="0">
+                <header>
+                    <button name="action_options" type="object" string="Options" class="btn-primary" icon="fa-sliders"/>
+                    <button name="action_pdf" type="object" string="PDF" icon="fa-file-pdf-o"/>
+                    <button name="action_xlsx" type="object" string="Excel" icon="fa-file-excel-o"/>
+                    <button name="action_preview" type="object" string="Refresh" icon="fa-refresh"/>
+                </header>
+                <sheet>
+                    <field name="report_type" invisible="1"/>
+                    <field name="preview_html" nolabel="1" readonly="1"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

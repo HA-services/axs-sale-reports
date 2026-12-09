@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_day_wise" model="ir.actions.act_window">
+        <field name="name">Day-Wise Product Sales</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'day_wise'}</field>
+    </record>
+    <record id="action_report_details" model="ir.actions.act_window">
+        <field name="name">Sales Details</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'details'}</field>
+    </record>
+    <record id="action_report_salesperson" model="ir.actions.act_window">
+        <field name="name">Sales by Salesperson</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'salesperson'}</field>
+    </record>
+    <record id="action_report_invoice_payment" model="ir.actions.act_window">
+        <field name="name">Invoice Payments</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'invoice_payment'}</field>
+    </record>
+    <record id="action_report_top_customers" model="ir.actions.act_window">
+        <field name="name">Top Customers</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'top_customers'}</field>
+    </record>
+    <record id="action_report_top_products" model="ir.actions.act_window">
+        <field name="name">Top Selling Products</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'top_products'}</field>
+    </record>
+    <record id="action_report_customer_analysis" model="ir.actions.act_window">
+        <field name="name">Customer Sales Analysis</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'customer_analysis'}</field>
+    </record>
+    <record id="action_report_profit" model="ir.actions.act_window">
+        <field name="name">Sales Product Profit</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'profit'}</field>
+    </record>
+    <record id="action_report_invoice_summary" model="ir.actions.act_window">
+        <field name="name">Sales Invoice Summary</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'invoice_summary'}</field>
+    </record>
+    <record id="action_report_indent" model="ir.actions.act_window">
+        <field name="name">Product Sales Indent</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'indent'}</field>
+    </record>
+    <record id="action_report_category" model="ir.actions.act_window">
+        <field name="name">Sales by Category</field>
+        <field name="res_model">axs.sale.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_report_wizard"/>
+        <field name="target">new</field>
+        <field name="context">{'default_report_type': 'category'}</field>
+    </record>
+
+    <menuitem id="menu_sale_reports_root" name="Sales Reports" parent="sale.sale_menu_root" sequence="45"
+              groups="sales_team.group_sale_salesman"/>
+    <menuitem id="menu_report_day_wise" name="Day-Wise Product Sales" parent="menu_sale_reports_root" action="action_report_day_wise" sequence="1"/>
+    <menuitem id="menu_report_details" name="Sales Details" parent="menu_sale_reports_root" action="action_report_details" sequence="2"/>
+    <menuitem id="menu_report_salesperson" name="Sales by Salesperson" parent="menu_sale_reports_root" action="action_report_salesperson" sequence="3"/>
+    <menuitem id="menu_report_invoice_payment" name="Invoice Payments" parent="menu_sale_reports_root" action="action_report_invoice_payment" sequence="4"/>
+    <menuitem id="menu_report_top_customers" name="Top Customers" parent="menu_sale_reports_root" action="action_report_top_customers" sequence="5"/>
+    <menuitem id="menu_report_top_products" name="Top Selling Products" parent="menu_sale_reports_root" action="action_report_top_products" sequence="6"/>
+    <menuitem id="menu_report_customer_analysis" name="Customer Sales Analysis" parent="menu_sale_reports_root" action="action_report_customer_analysis" sequence="7"/>
+    <menuitem id="menu_report_profit" name="Sales Product Profit" parent="menu_sale_reports_root" action="action_report_profit" sequence="8"/>
+    <menuitem id="menu_report_invoice_summary" name="Sales Invoice Summary" parent="menu_sale_reports_root" action="action_report_invoice_summary" sequence="9"/>
+    <menuitem id="menu_report_indent" name="Product Sales Indent" parent="menu_sale_reports_root" action="action_report_indent" sequence="10"/>
+    <menuitem id="menu_report_category" name="Sales by Category" parent="menu_sale_reports_root" action="action_report_category" sequence="11"/>
+
+    <menuitem id="menu_invoice_reports_root" name="Sales Invoice Reports" parent="account.menu_finance_reports" sequence="90"
+              groups="account.group_account_invoice"/>
+    <menuitem id="menu_invoice_report_payment" name="Invoice Payments" parent="menu_invoice_reports_root" action="action_report_invoice_payment" sequence="1"/>
+    <menuitem id="menu_invoice_report_summary" name="Sales Invoice Summary" parent="menu_invoice_reports_root" action="action_report_invoice_summary" sequence="2"/>
+</odoo>
